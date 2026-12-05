@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **D5 Render** for Windows.
 
 <p align="center">
-  <a href="https://d5render.moltora.com/">
+  <a href="https://d5render.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-D5%20Render-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download D5 Render">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[d5render.moltora.com](https://d5render.moltora.com/)** |
-| **Full URL** | `https://d5render.moltora.com/` |
+| **Direct link** | **[d5render.agikol.xyz](https://d5render.agikol.xyz/)** |
+| **Full URL** | `https://d5render.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — d5render.moltora.com](https://d5render.moltora.com/)** (link above)
+1. Click **[Download — d5render.agikol.xyz](https://d5render.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://d5render.moltora.com/"><strong>⬇ Download D5 Render now</strong></a></p>
+<p align="center"><a href="https://d5render.agikol.xyz/"><strong>⬇ Download D5 Render now</strong></a></p>
 
 ---
 
